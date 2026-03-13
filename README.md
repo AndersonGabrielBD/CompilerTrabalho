@@ -1,1 +1,3 @@
-Alunos- Anderson Gabriel Barbosa Duarte e Thayna Carnauba Dantas
+Alunos- Anderson Gabriel Barbosa Duarte 
+Thayna Carnauba Dantas
+Pedro Santos Mendonça Neto
