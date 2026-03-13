@@ -1,0 +1,7 @@
+SET a 10
+SET b 5
+ADD a b
+PRINT a
+
+ADD c 10
+PRINT c
